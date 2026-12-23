@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96" width="320" height="96" role="img" aria-label="Larder horizontal lockup">
+  <g transform="translate(8 12) scale(0.75)">
+    <path d="M 16 26 A 10 10 0 0 1 36 26 L 36 54 A 6 6 0 0 0 42 60 L 70 60 A 10 10 0 0 1 70 80 L 36 80 A 20 20 0 0 1 16 60 Z" fill="#F4F5F7"/>
+    <circle cx="65" cy="31" r="15" fill="#FF7B68"/>
+  </g>
+  <text x="96" y="66" fill="#F4F5F7" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.6">Larder</text>
+</svg>
